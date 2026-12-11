@@ -178,7 +178,8 @@ dialog.win-pop .win-bar { position: sticky; top: 0; z-index: 2; }
 
 /* hakkımda */
 .me { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-.avatar { width: 104px; height: 104px; flex: none; border-radius: 50%; background: var(--kopuk); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 4px var(--inci), 0 0 0 6px var(--sigsu); }
+.avatar { width: 120px; height: 120px; flex: none; border-radius: 50%; overflow: hidden; background: #7FD6E3; box-shadow: 0 0 0 4px var(--inci), 0 0 0 6px var(--sigsu); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
 .me-name { font: 600 34px/1.15 var(--baslik); }
 .me-handle { color: var(--koyu-yosun); }
 .me-role { margin-top: 4px; font-size: 16px; font-weight: 700; color: var(--ikincil); }
