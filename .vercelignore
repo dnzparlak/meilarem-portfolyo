@@ -2,3 +2,5 @@ tests/
 dev-server.mjs
 README.md
 .env.example
+.env*
+.vercel/
