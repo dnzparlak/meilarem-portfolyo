@@ -185,6 +185,14 @@ dialog.win-pop .win-bar { position: sticky; top: 0; z-index: 2; }
 .me-role { margin-top: 4px; font-size: 16px; font-weight: 700; color: var(--ikincil); }
 .text { font-size: 16px; line-height: 1.7; }
 .sub { margin-top: 4px; font: 600 22px var(--baslik); }
+.does { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.do { padding: 14px 14px 12px; border-radius: 16px; display: flex; flex-direction: column; gap: 4px; }
+.do strong { font: 600 17px/1.2 var(--baslik); }
+.do span { font-size: 13.5px; line-height: 1.45; color: var(--ikincil); }
+.d-aqua { background: #DDF3F7; } .d-sun { background: #FFF0C7; } .d-coral { background: #FFE2DA; } .d-mint { background: #DDF4E6; }
+.steps { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 15.5px; line-height: 1.6; }
+.steps li::marker { font: 700 15px var(--baslik); color: var(--koyu-yosun); }
+.steps strong { color: var(--koyu-yosun); }
 .tools { margin: 0; display: flex; flex-direction: column; gap: 12px; }
 .tool-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .tool-row dt { width: 140px; flex: none; font-size: 14px; font-weight: 800; color: var(--koyu-yosun); }
