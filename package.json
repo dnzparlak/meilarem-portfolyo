@@ -1,0 +1,12 @@
+{
+  "name": "meilarem-portfolyo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deniz Parlak (meilarem) kişisel portfolyo sitesi",
+  "type": "module",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
